@@ -1,48 +1,16 @@
-## Hey there, I'm Renn
+# Hey, I'm Renn
 
-*"Probably breaking something right now. Or rolling dice."*
+Cybersecurity student from Brazil, focused on AppSec (Orange Team),
+AI security and GRC — building projects that connect theory and practice.
 
-Linux enthusiast | Offensive security in progress | 80s rock on repeat
+## Current quest
+- Studying cybersecurity and application security (OWASP)
+- Exploring security for AI automations and agents
+- Building local, privacy-minded security tools
+- Documenting the journey in my journal
 
----
+## Tools I use
+Python · Linux · Bash · Git · Burp Suite · Wireshark · Nmap
 
-### What I'm up to
-
-* Breaking things legally on Kali Linux
-* Automating the boring stuff with Python and bash
-* Documenting everything – fails, fixes, and bad puns – in my `journal`
-* Leveling up: eJPT -> OSCP (milestones, not finish lines)
-
-### When I'm not in front of a terminal
-
-* 🏃‍♂️ Running or lifting – moving keeps the mind sharp
-* 🐧 Gaming on Linux – yes, it works. No, I won't switch.
-* 🎲 Tabletop RPGs – rolling dice and improvising stories
-* 🎸 80s rock – volume up, `sudo` optional
-* 🧘‍♂️ Mindfulness – because calm hands type better commands
-
-### Current lab & studies
-
-* Anhanguera – Cybersecurity Technologist
-* Cisco Networking Academy – networking fundamentals
-* Google Cybersecurity Certificate (Coursera)
-* OverTheWire (Bandit) – 25 levels of Linux abuse
-* Google AI Essentials – prompt engineering with purpose
-* Home lab: Kali, Nmap, Wireshark, Hydra, Burp Suite
-
-### Why this journal exists
-
-Good pentesters think like engineers before they think like attackers.
-I'm building both – one commit, one broken exploit, one fixed script at a time.
-
-No filters. Public. Real evolution.
-
----
-
-📖 **My learning journal:** [github.com/rennpereira/journal](https://github.com/rennpereira/journal)  
-💼 **LinkedIn:** [linkedin.com/in/rennpereira](https://linkedin.com/in/rennpereira)  
-🎮 **RPG or tech talk? Hit me up.**  
-
-*"Let's see where this goes."*
-
-– Renn
+## Side quests
+Linux gaming, tabletop RPG and 80s rock on repeat.
