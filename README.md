@@ -6,9 +6,11 @@
 
 Cybersecurity student from Natal, RN, Brazil, focused on **AppSec (Orange Team)**, **AI security** and **GRC**. I build small, secure automations and finished pieces and document what I learned, what broke and what comes next — no certification claims I have not earned, just the work.
 
+*(Registro em inglês; converso em português — me chama no [LinkedIn](https://www.linkedin.com/in/rennpereira).)*
+
 ### `$ cat current_quest.txt`
 
-Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: a small local AppSec lab.
+Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: a small local AppSec lab. Building a local auditor for AI agents — happy to talk with builders shipping automations.
 
 ### `$ tail journal.log`
 
