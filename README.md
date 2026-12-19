@@ -1,16 +1,26 @@
-# Hey, I'm Renn
+<p align="center">
+  <img src="banner.png" alt="renato@orange-team: ~/journal — Renato “Renn” Pereira, Orange Team (AppSec), OWASP & AI Security, GRC" width="100%">
+</p>
 
-Cybersecurity student from Brazil, focused on AppSec (Orange Team),
-AI security and GRC — building projects that connect theory and practice.
+### `$ whoami`
 
-## Current quest
-- Studying cybersecurity and application security (OWASP)
-- Exploring security for AI automations and agents
-- Building local, privacy-minded security tools
-- Documenting the journey in my journal
+Cybersecurity student from Natal, RN, Brazil, focused on **AppSec (Orange Team)**, **AI security** and **GRC**. I build small, finished pieces and document what I learned, what broke and what comes next — no certification claims I have not earned, just the work.
 
-## Tools I use
-Python · Linux · Bash · Git · Burp Suite · Wireshark · Nmap
+### `$ cat current_quest.txt`
 
-## Side quests
-Linux gaming, tabletop RPG and 80s rock on repeat.
+Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: a small local AppSec lab.
+
+### `$ tail journal.log`
+
+| Date | Entry | Focus |
+|---|---|---|
+| 2026-12-19 | [JOURNAL-002 — Replacing eval() with an Allowlist](https://github.com/rennpereira/journal/blob/main/JOURNAL-002.md) | Safe math parser in Python with `ast` |
+| 2026-12-19 | [JOURNAL-001 — The Beginning, Orange Team Edition](https://github.com/rennpereira/journal/blob/main/JOURNAL-001.md) | Relaunching the journal in the Orange Team direction |
+
+### `$ ls tools/`
+
+`python` · `linux` · `owasp` · `ai-security` · `grc` · `lgpd`
+
+### `$ now_playing`
+
+RPG · Linux gaming · [80s rock mixtape](https://music.youtube.com/playlist?list=PLMEwCWgQqXPYWq-VZgX_xfV7-AVOXteu5) 🎸
