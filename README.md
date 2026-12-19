@@ -4,7 +4,7 @@
 
 ### `$ whoami`
 
-Cybersecurity student from Natal, RN, Brazil, focused on **AppSec (Orange Team)**, **AI security** and **GRC**. I build small, finished pieces and document what I learned, what broke and what comes next — no certification claims I have not earned, just the work.
+Cybersecurity student from Natal, RN, Brazil, focused on **AppSec (Orange Team)**, **AI security** and **GRC**. I build small, secure automations and finished pieces and document what I learned, what broke and what comes next — no certification claims I have not earned, just the work.
 
 ### `$ cat current_quest.txt`
 
@@ -19,7 +19,7 @@ Learning in public through my [journal](https://github.com/rennpereira/journal):
 
 ### `$ ls tools/`
 
-`python` · `linux` · `owasp` · `ai-security` · `grc` · `lgpd`
+`python` · `linux` · `secure-automation` · `owasp` · `ai-security` · `grc` · `lgpd`
 
 ### `$ now_playing`
 
