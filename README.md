@@ -10,12 +10,13 @@ Cybersecurity student from Natal, RN, Brazil, focused on **AppSec (Orange Team)*
 
 ### `$ cat current_quest.txt`
 
-Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: a small local AppSec lab. Building a local auditor for AI agents — happy to talk with builders shipping automations.
+Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: an auditor's-eye check on the IDOR lab. Building a local auditor for AI agents — happy to talk with builders shipping automations.
 
 ### `$ tail journal.log`
 
 | Date | Entry | Focus |
 |---|---|---|
+| 2026-12-20 | [JOURNAL-003 — Building a Small Shield Against IDOR](https://github.com/rennpereira/journal/blob/main/JOURNAL-003.md) | IDOR defense: scoped lookup, audit log, 18 tests |
 | 2026-12-19 | [JOURNAL-002 — Replacing eval() with an Allowlist](https://github.com/rennpereira/journal/blob/main/JOURNAL-002.md) | Safe math parser in Python with `ast` |
 | 2026-12-19 | [JOURNAL-001 — The Beginning, Orange Team Edition](https://github.com/rennpereira/journal/blob/main/JOURNAL-001.md) | Relaunching the journal in the Orange Team direction |
 
