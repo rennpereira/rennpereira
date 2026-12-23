@@ -10,20 +10,21 @@ Cybersecurity student from Natal, RN, Brazil, focused on **AppSec (Orange Team)*
 
 ### `$ cat current_quest.txt`
 
-Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: an auditor's-eye check on the IDOR lab. Building a local auditor for AI agents — happy to talk with builders shipping automations.
+Learning in public through my [journal](https://github.com/rennpereira/journal): one entry per finished piece. Next piece: cover the companion SSL VPN flaws in edge-inventory-checker. Building a local, read-only Cisco ASA/FTD exposure checker, with tests.
 
 ### `$ tail journal.log`
 
 | Date | Entry | Focus |
 |---|---|---|
-| 2026-12-20 | [JOURNAL-003 — Building a Small Shield Against IDOR](https://github.com/rennpereira/journal/blob/main/JOURNAL-003.md) | IDOR defense: scoped lookup, audit log, 18 tests |
+| 2026-12-23 | [JOURNAL-004 — The checker that never downgrades "exposed"](https://github.com/rennpereira/journal/blob/main/JOURNAL-004.md) | Cisco ASA/FTD exposure checker, 17 tests |
+| 2026-12-20 | [JOURNAL-003 — Building a Small Shield Against IDOR](https://github.com/rennpereira/journal/blob/main/JOURNAL-003.md) | IDOR defense: scoped lookup, indistinguishable 404, audit log |
 | 2026-12-19 | [JOURNAL-002 — Replacing eval() with an Allowlist](https://github.com/rennpereira/journal/blob/main/JOURNAL-002.md) | Safe math parser in Python with `ast` |
 | 2026-12-19 | [JOURNAL-001 — The Beginning, Orange Team Edition](https://github.com/rennpereira/journal/blob/main/JOURNAL-001.md) | Relaunching the journal in the Orange Team direction |
 
-### `$ ls tools/`
+### `$ ls ~/stack`
 
-`python` · `linux` · `secure-automation` · `owasp` · `ai-security` · `grc` · `lgpd`
+Python · Linux · Git/GitHub · OWASP Top 10 · AppSec fundamentals · AI security (studying) · GRC (studying)
 
-### `$ now_playing`
+### `$ cat now_playing.txt`
 
-RPG · Linux gaming · [80s rock mixtape](https://music.youtube.com/playlist?list=PLMEwCWgQqXPYWq-VZgX_xfV7-AVOXteu5) 🎸
+RPGs (a lot), story-driven games, 3D printing, and a cat named Mochila. 🎲
